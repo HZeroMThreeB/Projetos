@@ -45,6 +45,6 @@ networks:
   wordpress-overlay:
     driver: overlay
     attachable: true
-    name: wordpress-verlay
+    name: wordpress-overlay
     driver_opts:
       encrypted: "true"
